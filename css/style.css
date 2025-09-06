@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px 1fr;
+    font-family: sans-serif;
+}
+header{
+    grid-column: 1/-1;
+    height: 160px;
+    width: 100%;
+    display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+padding: 0 16px;
+/* gap: 400px; */
+}
+.btn{
+    width: 60px;
+    height: 30px;
+}
+.search-filter{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+.search{
+    display: flex;
+    align-items: center;
+     gap: 5px;
+}
+.filter{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.dropdown__menu{
+    width: 200px;
+    height: 25px;
+}
+.filter-txt{
+    font-size: 16px;
+    font-weight: normal;
+}
+.input__search{
+    height: 30px;
+    width: 250px;
+    padding-left: 16px;
+
+}
+.form{
+    width: 400px;
+    height: 150px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 20px 1fr 1fr 60px;
+    gap: 5px;
+    border: 1px solid;
+    padding: 5px 0px;
+
+}
+.form__input{
+    width: 100px;
+    height: 30px;
+    align-self: center;
+    justify-self: center; 
+    text-align: center;
+}
+.form__title{
+    grid-column: 1/-1;
+    font-size: 18px;
+    padding-left: 16px;
+}
+.form__label{
+    align-self: center;
+    justify-self: center;
+}
+.btn-add{
+align-self: center;
+justify-self: center;
+grid-column: 1/-1;
+}
+main{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    display: flex;
+    flex-direction: column;
+    padding-right: 32px;
+    gap: 12px;
+    justify-self: end;
+}
+table{
+    width: 75%;
+    border-collapse: collapse;
+    font-size: 18px;
+    /* margin-left: 32px; */
+}
+.btn_show{
+    width: 80px;
+    height: 40px;
+    align-self: center;
+    justify-self: center;
+}
+thead{
+    background-color: #f2f2f2;
+}
+tbody{
+    opacity: 0;
+}
+th{
+    border: 1px solid #dddd;
+    text-align: center;
+    padding: 8px;
+}
+.student{
+    border: 1px solid #dddd;
+    text-align: center;
+    padding: 8px;
+}
+footer{
+    align-self: center;
+    grid-column: 2/3;
+    /* border: 1px solid; */
+width: 200px;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+justify-content: center;
+padding-left: 16px;
+gap: 12px;
+}
+.student__grade{
+    color: aqua;
+}

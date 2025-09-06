@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Tulip College | Dashboard</title>
+  </head>
+  <body>
+    <header>
+      <form class="search-filter">
+        <div class="search">
+          <input
+            type="search"
+            class="input__search"
+            placeholder="Search Student" />
+
+          <button class="btn btn-search">search</button>
+        </div>
+        <div class="filter">
+          <h2 class="filter-txt">Course Filter</h2>
+          <select class="dropdown__menu">
+            <option value="1" selected = "selected">Course</option>
+            <option value="2">MAT201</option>
+            <option value="3">PHY203</option>
+            <option value="4">CS230</option>
+            <option value="5">MAT207</option>
+            <option value="6">PHY205</option>
+          </select>
+          <button class="btn btn-filter">filter</button>
+        </div>
+      </form>
+      <form class="form">
+        <h2 class="form__title">Add Student</h2>
+        <input type="text" class="form__input form__input__name" />
+        <input type="text" class="form__input form__input__course" />
+        <input type="text" class="form__input form__input__grade" />
+        <label class="form__label form__label__name">Name</label>
+        <label class="form__label form__label__course">Course</label>
+        <label class="form__label form__label__grade">Grade</label>
+        <button class="btn btn-add">Add</button>
+      </form>
+    </header>
+
+    <main>
+      <table>
+        <thead>
+          <th>Name</th>
+          <th>Courses</th>
+          <th>Grade</th>
+          <th>Actions</th>
+        </thead>
+        <tbody class="table__body">
+          
+        </tbody>
+      </table>
+      <button class="btn_show">Show Students</button>
+    </main>
+    <footer>
+      <h1>Stats</h1>
+      <h3 class="count">Count:</h3>
+      <h3 class="average">Average:</h3>
+      <h3 class="max">Max:</h3>
+      <h3 class="min">Min:</h3>
+    </footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
