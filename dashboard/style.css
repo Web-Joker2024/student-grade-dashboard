@@ -1,0 +1,133 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100%;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: 100px 1fr;
+}
+nav{
+    border: 1px solid;
+    grid-column: 1;
+    grid-row: 1/-1;
+}
+header{
+    border: 1px solid;
+    grid-column: 2;
+    grid-row: 1/2;
+}
+main{
+    grid-column: 2/3;
+    display: grid;
+grid-template-columns: 250px 500px 250px;
+grid-template-rows: 130px 130px 200px;
+row-gap: 24px;
+column-gap: 12px;
+
+padding: 24px 12px;
+background-color: #F9FAFB;
+}
+.box{
+    border: 1px solid #e9e9e9;
+    background-color: #fff;
+    border-radius: 12px;
+}
+.search-container{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+.input__search{
+    width: 220px;
+    height: 35px;
+    padding-left: 12px;
+    border-radius: 8px;
+    border: 1px solid #adadad;
+}
+.btn-search{
+    width: 220px;
+    height: 35px;
+    border-radius: 8px;
+    border: 1px solid #adadad;
+}
+.filter-container{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    display: flex;
+    flex-direction: column;
+    padding-left: 12px;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+.filter-txt{
+    font-size: 14px;
+}
+.dropdown__menu{
+    width: 200px;
+    height: 35px;
+    padding: 0px 12px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+.btn-filter{
+    width: 200px;
+    height: 35px;
+    border-radius: 8px;
+    border: 1px solid #b2b2b2;
+}
+.students-list{
+    grid-column: 2/3;
+    grid-row: 1/-1;
+}
+.add-container{
+    grid-column: 3/4;
+    grid-row: 1/3;
+    display: flex;
+    flex-direction: column;
+}
+.form{
+    display: grid;
+grid-template-columns: 1fr;
+grid-template-rows: 30px 20px 40px 20px 40px 20px 40px 50px;
+padding: 12px;
+}
+.form__title{
+
+    margin-left: 24px;
+}
+.form__label{
+margin-left: 16px;
+}
+.form__input{
+    width: 200px;
+    height: 35px;
+    justify-self: center;
+    align-items: center;
+    padding-left: 12px;
+    font-size: 18px;
+
+}
+.btn-add{
+    margin-top: 12px;
+    height: 35px;
+    width: 200px;
+    align-self: center;
+    justify-self: center;
+}
+.stats-container{
+    grid-column: 3/4;
+    grid-row: 3/4; 
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+}
